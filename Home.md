@@ -12,7 +12,7 @@ None of CQC is currently available for Linux development. If CIDLib's Linux supp
 
 So something like this, continuing with the example in the readme:
 
-%SystemRoot%\system32\cmd.exe /k %CID_DEVTREE%\CQC_Dev\Source\Cmd\Win32\SetCQCEnv.Cmd D: \Development\CQSL\CQC_Dev Dev \Development\CQSL\CID_Dev WIN32_WIN7
+`%SystemRoot%\system32\cmd.exe /k %CID_DEVTREE%\CQC_Dev\Source\Cmd\Win32\SetCQCEnv.Cmd D: \Development\CQSL\CQC_Dev Dev \Development\CQSL\CID_Dev WIN32_WIN7`
 
 So this runs the setup batch file for CQC and passes it:
 
